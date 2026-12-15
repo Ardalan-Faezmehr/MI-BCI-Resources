@@ -7,6 +7,8 @@ Motor Imagery Brain-Computer Interfaces (MI-BCI), accompanying the review paper:
 > Motor Imagery Brain-Computer Interfaces**
 >
 > Ardalan Faezmehr, Shahab Fatemi, Vahid Shalchyan, Mohammad Reza Daliri
+> Article DOI: 10.1002/eng2.71234
+> Journal: Engineering Reports
 
 ---
 
